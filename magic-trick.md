@@ -1,6 +1,6 @@
 [Verse 1] E minor, C, G, D. Yet again in love and they didn't mirror. That boy was it and it's clearer. They turned those I turned to. With their ex, I left town and still couldn't let it go.
 
-[Verse 2] E minor, C, G, D. They showed me a trick. They killed me so they could feel alive again. I tried to vanish so I could feel again.
+[Verse 2] E minor, C, G, D. They showed me a trick. They killed me to feel alive again. I tried to vanish so I could feel again.
 
 [Chorus] C, G, D, E minor. Grief is love with nowhere to go. They vanish like we made it so. The heart only heals when you learn to love again. Do a magic trick and show no one.
 
