@@ -12,4 +12,4 @@
 
 [Final Chorus] C, G, D, E minor. Grief is love with nowhere to go. They vanish and say we made it so. Do a magic trick and show no one.
 
-[Outro] Single E minor note, held, then let it go. Make it real.
+[Outro] Single E minor note, held, then let it go.
