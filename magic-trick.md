@@ -2,7 +2,7 @@
 
 [Verse 2] E minor, C, G, D. They showed me a trick. They killed me so they could feel alive again. I tried to vanish so I could feel again.
 
-[Chorus] C, G, D, E minor. Grief is love with nowhere to go. They vanish like we made it so. The heart can only heal when you learn to love again. Do a magic trick and show no one.
+[Chorus] C, G, D, E minor. Grief is love with nowhere to go. They vanish like we made it so. The heart only heals when you learn to love again. Do a magic trick and show no one.
 
 [Bridge] Bare single notes. Pull a rabbit out my chest. It was me the whole time. Every trick I swore was real was a wound that was mine. A minor, F, C, G, hold the G.
 
