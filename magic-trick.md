@@ -1,4 +1,4 @@
-[Verse 1] E minor, C, G, D. Yet again in love and they didn't mirror. That boy was it and it's clearer. They turned those I turned to. With their ex, I left town and still couldn't let it go.
+[Verse 1] E minor, C, G, D. Yet again in love and they didn't mirror. That boy was it and it's clearer. They turned those I turned to. With their ex, I left town.
 
 [Verse 2] E minor, C, G, D. They showed me a trick. They killed me to feel alive again. I tried to vanish so I could feel again.
 
