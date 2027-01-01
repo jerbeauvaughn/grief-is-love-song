@@ -1,4 +1,4 @@
-[Verse 1] E minor, C, G, D. Yet again in love with someone who didn't mirror. They wanted a life. It's clearer. That boy was it and I was the sacrificial rite. They turned those I turned to. With their ex, I left town and still couldn't let it go.
+[Verse 1] E minor, C, G, D. Yet again in love with someone who didn't mirror. It's clearer that they wanted a wife. That boy was it and I was the sacrificial rite. They turned those I turned to. With their ex, I left town and still couldn't let it go.
 
 [Verse 2] E minor, C, G, D. They showed me a trick. They killed me so they could feel alive again. I tried to vanish so I could feel again.
 
